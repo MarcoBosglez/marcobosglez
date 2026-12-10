@@ -1,6 +1,6 @@
 # Hi, I'm Marco Bosquez 👋
 
-I'm a **Software Engineer** and **Digital Artist** pursuing my M.S. in Computer Science at DigiPen. I specialize in backend development, AI integration, full-stack web development, and digital art.
+I'm a **Software Engineer** and **Hobbyist Digital Artist** pursuing my M.S. in Computer Science at DigiPen. I specialize in backend development, AI integration, full-stack web development, and digital art.
 
 - **Education:** M.S. Computer Science @ DigiPen | B.S. CS & Tech @ Tecnologico de Monterrey (ITESM)
 - **Experience:** Ex-Backend Developer @ Capgemini/BBVA | Ex-Parse Engineer @ Scale AI | Google SPS Alumni
