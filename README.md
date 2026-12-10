@@ -16,12 +16,4 @@ I'm a **Software Engineer** and **Hobbyist Digital Artist** pursuing my M.S. in 
 
 ---
 
-Outside of Tech:
-
-Digital Art & Illustration
-Martial Arts & Gym
-Video Games & Game Design
-
----
-
 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/marco-bosquez) | 🌐 [Website](https://macdmrk.vercel.app)
