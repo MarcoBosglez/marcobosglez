@@ -5,7 +5,7 @@ I'm a **Software Engineer** and **Hobbyist Digital Artist** pursuing my M.S. in 
 - **Education:** M.S. Computer Science @ DigiPen | B.S. CS & Tech @ Tecnologico de Monterrey (ITESM)
 - **Experience:** Ex-Backend Developer @ Capgemini/BBVA | Ex-Parse Engineer @ Scale AI | Google SPS Alumni
 -  **Creative Space:** Building interactive tools, web platforms, and digital art
--  **Currently Building:** [macdmrk](https://macdmrk.vercel.app) — My personal portfolio and creative hub
+-  **Currently Building:** [macdmrk](https://macdmrk.dev) — My personal portfolio and creative hub
 
 ---
 
@@ -16,4 +16,4 @@ I'm a **Software Engineer** and **Hobbyist Digital Artist** pursuing my M.S. in 
 
 ---
 
-**Connect with me:** [LinkedIn](https://www.linkedin.com/in/marco-bosquez) | 🌐 [Website](https://macdmrk.vercel.app)
+**Connect with me:** [LinkedIn](https://www.linkedin.com/in/marco-bosquez) | 🌐 [Website](https://macdmrk.dev)
